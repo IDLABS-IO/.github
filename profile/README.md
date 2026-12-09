@@ -1,5 +1,5 @@
 
-![IDLABS IO](./assets/banner.png)
+![IDLABS IO](./profile/banner.png)
 **Engineering software. Building products. Exploring what's next.**
 
 IDLABS IO is an independent technology company based in Paris, France,
