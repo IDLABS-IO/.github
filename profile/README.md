@@ -37,11 +37,15 @@ from initial concept to production.
 Our approach combines technical excellence, simplicity,
 user experience and long-term product thinking.
 
-## Our Products
+## Our Products & Ventures
 
 | Product | Description | Status |
 | --- | --- | --- |
 | [diaspora.immo](https://diaspora.immo) | Real estate platform connecting Senegal and its global diaspora. | Live |
+| [LEST](https://www.getlest.com) | Mobile fitness application dedicated to weighted training, rucking and performance tracking. | Website live |
+| [Blu Africa](https://blu.africa) | Digital product studio building marketplaces and technology platforms for African markets. | Active |
+
+New products and open-source initiatives are currently in development.
 
 New products and open-source initiatives are currently in development.
 
