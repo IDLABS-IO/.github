@@ -1,7 +1,7 @@
 
 [![IDLABS IO](./banner.png)](https://idlabs.io)
 
-**Engineering software. Building products. Exploring what's next.****Engineering software. Building products. Exploring what's next.**
+**Engineering software. Building products. Exploring what's next.**
 
 IDLABS IO is an independent technology company based in Paris, France,
 focused on software engineering, artificial intelligence, digital products
