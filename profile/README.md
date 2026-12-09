@@ -47,8 +47,6 @@ user experience and long-term product thinking.
 
 New products and open-source initiatives are currently in development.
 
-New products and open-source initiatives are currently in development.
-
 ## Open Source
 
 We believe open source is a fundamental driver of technological
